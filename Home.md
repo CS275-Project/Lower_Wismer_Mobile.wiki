@@ -1,0 +1,1 @@
+Welcome to the Lower_Wismer_Mobile wiki! This is where our team of aspiring, young, software engineers will document and save things we find pertinent to our success on the project! This will be done by attaching files and URL's to certain pages we can refer back to later. Ahh.. the wonders of modern technology am I right? Anyway, we are looking forward to getting to work !!!
